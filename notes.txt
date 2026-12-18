@@ -1,0 +1,8 @@
+Voice Capture, what is it?
+
+- And attempt to try to record the audio that comes out of the speakers and also the audio that goes in the mic. 
+- This will have a GTK UI and I can select the sources that would be captured. It can be two, but more than two as well. Mostly it's always gonna be two. Or one. 
+- I can just select the input sources from the main dashboard UI of this app and uh just click on start. When I click on start, it should start capturing goes through the output source as well as the input source into the system. 
+- Keep it simple and its build for myself mainly. 
+- The transcripts of whatever has been recorded can go into a selected folder that can that has been configured, maybe in a config, maybe again in a section on the dashboard itself. Lets go with a config file, but app dashboard (the only screen) will show the path where the trnscription will be stored.
+- Also in the transcription mention for each of the lines with the timestamps and the source. Maybe just define the source at the start of the file, but then reuse that variable so that every single line can be noted that it was spoken in into the mic or it was recorded from the voice of the speaker, say if it has been in a meeting. 

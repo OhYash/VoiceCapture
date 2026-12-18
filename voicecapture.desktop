@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Voice Capture
+Comment=Record microphone and speaker audio sources with timestamped transcripts
+Exec=/home/yash-tg/code/gtk_apps/VoiceCapture/run.sh
+Icon=audio-input-microphone
+Terminal=false
+Categories=AudioVideo;Audio;Recorder;
+StartupWMClass=dev.local.VoiceCapture
